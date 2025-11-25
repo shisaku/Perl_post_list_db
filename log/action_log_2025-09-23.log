@@ -1,0 +1,360 @@
+[INFO]_2025/09/23 09:29:36_POST-LIST-100_post_list.cgi start
+[INFO]_2025/09/23 09:29:36_POST-LIST-HANDLER-100_投稿ファイル読込処理_全投稿一覧取得処理開始
+[INFO]_2025/09/23 09:29:36_POST-LIST-HANDLER-100_投稿ファイル読込処理_全投稿一覧取得処理終了
+[INFO]_2025/09/23 09:29:36_POST-LIST-100_投稿一覧画面表示処理終了
+[INFO]_2025/09/23 09:30:37_POST-LIST-100_post_list.cgi START
+[INFO]_2025/09/23 09:30:37_POST-LIST-HANDLER-100_投稿ファイル読込処理_全投稿一覧取得処理開始
+[INFO]_2025/09/23 09:30:37_POST-LIST-HANDLER-100_投稿ファイル読込処理_全投稿一覧取得処理終了
+[INFO]_2025/09/23 09:30:37_POST-LIST-100_post_list.cgi END
+[INFO] 2025/09/23 09:32:08 POST-LIST-100 post_list.cgi START
+[INFO] 2025/09/23 09:32:08 POST-LIST-HANDLER-100 投稿ファイル読込処理_全投稿一覧取得処理開始
+[INFO] 2025/09/23 09:32:08 POST-LIST-HANDLER-100 投稿ファイル読込処理_全投稿一覧取得処理終了
+[INFO] 2025/09/23 09:32:08 POST-LIST-100 post_list.cgi END
+[INFO] 2025/09/23 09:33:22 POST-LIST-100 post_list.cgi START
+[INFO] 2025/09/23 09:33:22 POST-LIST-HANDLER-100 PostListHandler.pm get_all_post_list START
+[INFO] 2025/09/23 09:33:22 POST-LIST-HANDLER-100 投稿ファイル読込処理_全投稿一覧取得処理終了
+[INFO] 2025/09/23 09:33:22 POST-LIST-100 post_list.cgi END
+[INFO] 2025/09/23 09:34:06 POST-LIST-100 post_list.cgi START
+[INFO] 2025/09/23 09:34:06 POST-LIST-200 PostListHandler.pm get_all_post_list START
+[INFO] 2025/09/23 09:34:06 POST-LIST-200 投稿ファイル読込処理_全投稿一覧取得処理終了
+[INFO] 2025/09/23 09:34:06 POST-LIST-100 post_list.cgi END
+[INFO] 2025/09/23 09:35:03 POST-LIST-100 post_list.cgi START
+[INFO] 2025/09/23 09:35:03 POST-LIST-200 PostListHandler.pm get_all_post_list() START
+[INFO] 2025/09/23 09:35:03 POST-LIST-200 PostListHandler.pm get_all_post_list() END
+[INFO] 2025/09/23 09:35:03 POST-LIST-100 post_list.cgi END
+[INFO] 2025/09/23 09:37:28 POST-LIST-100 post_list.cgi START
+[INFO] 2025/09/23 09:37:28 POST-LIST-200 PostListHandler.pm get_all_post_list() START
+[ERROR] 2025/09/23 09:37:28 POST-LIST-200 PostListHandler.pm get_all_post_list() NOT FOUND POST LIST FILE at /usr/local/apache2/cgi-bin/module/PostListHandler.pm line 23.
+[INFO] 2025/09/23 09:37:28 POST-LIST-200 PostListHandler.pm get_all_post_list() END
+[INFO] 2025/09/23 09:37:28 POST-LIST-100 post_list.cgi END
+[INFO] 2025/09/23 09:38:41 POST-LIST-100 post_list.cgi START
+[INFO] 2025/09/23 09:38:41 POST-LIST-200 PostListHandler.pm get_all_post_list() START
+[INFO] 2025/09/23 09:38:41 POST-LIST-200 PostListHandler.pm get_all_post_list() END
+[INFO] 2025/09/23 09:38:41 POST-LIST-100 post_list.cgi END
+[INFO] 2025/09/23 09:38:44 POST-LIST-100 post_list.cgi START
+[INFO] 2025/09/23 09:38:44 POST-LIST-200 PostListHandler.pm get_all_post_list() START
+[INFO] 2025/09/23 09:38:44 POST-LIST-200 PostListHandler.pm get_all_post_list() END
+[INFO] 2025/09/23 09:38:44 POST-LIST-100 post_list.cgi END
+[INFO] 2025/09/23 09:47:21 POST-LIST-200 delete_post.pl START
+[ERROR] 2025/09/23 09:47:21 POST-LIST-200 delete_post.pl FAILED JSON PARSE
+[INFO] 2025/09/23 09:49:30 POST-LIST-100 post_list.cgi START
+[INFO] 2025/09/23 09:49:30 POST-LIST-200 PostListHandler.pm get_all_post_list() START
+[INFO] 2025/09/23 09:49:30 POST-LIST-200 PostListHandler.pm get_all_post_list() END
+[INFO] 2025/09/23 09:49:30 POST-LIST-100 post_list.cgi END
+[INFO] 2025/09/23 09:49:36 POST-LIST-200 delete_post.pl START
+[ERROR] 2025/09/23 09:49:36 POST-LIST-200 malformed JSON string, neither array, object, number, string or atom, at character offset 0 (before "(end of string)") at /usr/local/apache2/cgi-bin/perl/delete_post.pl line 26.
+
+[INFO] 2025/09/23 09:49:36 POST-LIST-200 delete_post.pl END
+[INFO] 2025/09/23 09:50:25 POST-LIST-100 post_list.cgi START
+[INFO] 2025/09/23 09:50:25 POST-LIST-200 PostListHandler.pm get_all_post_list() START
+[INFO] 2025/09/23 09:50:25 POST-LIST-200 PostListHandler.pm get_all_post_list() END
+[INFO] 2025/09/23 09:50:25 POST-LIST-100 post_list.cgi END
+[INFO] 2025/09/23 09:50:31 POST-LIST-200 delete_post.pl START
+[ERROR] 2025/09/23 09:50:31 POST-LIST-200 malformed JSON string, neither array, object, number, string or atom, at character offset 0 (before "(end of string)") at /usr/local/apache2/cgi-bin/perl/delete_post.pl line 26.
+[INFO] 2025/09/23 09:50:31 POST-LIST-200 delete_post.pl END
+[INFO] 2025/09/23 09:50:51 POST-LIST-100 post_list.cgi START
+[INFO] 2025/09/23 09:50:51 POST-LIST-200 PostListHandler.pm get_all_post_list() START
+[INFO] 2025/09/23 09:50:51 POST-LIST-200 PostListHandler.pm get_all_post_list() END
+[INFO] 2025/09/23 09:50:51 POST-LIST-100 post_list.cgi END
+[INFO] 2025/09/23 09:51:00 POST-LIST-200 delete_post.pl START
+[INFO] 2025/09/23 09:51:00 POST-LIST-200 PostListHandler.pm get_all_post_list() START
+[INFO] 2025/09/23 09:51:00 POST-LIST-200 PostListHandler.pm get_all_post_list() START
+[INFO] 2025/09/23 09:51:00 POST-LIST-200 PostListHandler.pm get_all_post_list() END
+[INFO] 2025/09/23 09:51:00 POST-LIST-200 delete_post.pl END
+[INFO] 2025/09/23 09:51:00 POST-LIST-100 post_list.cgi START
+[INFO] 2025/09/23 09:51:00 POST-LIST-200 PostListHandler.pm get_all_post_list() START
+[INFO] 2025/09/23 09:51:00 POST-LIST-200 PostListHandler.pm get_all_post_list() END
+[INFO] 2025/09/23 09:51:00 POST-LIST-100 post_list.cgi END
+[INFO] 2025/09/23 10:00:37 POST-LIST-200 delete_post.pl START
+[INFO] 2025/09/23 10:00:37 POST-LIST-200 PostListHandler.pm delete_post_list() START
+[INFO] 2025/09/23 10:00:37 POST-LIST-200 PostListHandler.pm get_all_post_list() START
+[ERROR] 2025/09/23 10:00:37 POST-LIST-200 PostListHandler.pm NOT FOUND POST LIST FILE at /usr/local/apache2/cgi-bin/module/PostListHandler.pm line 23.
+[INFO] 2025/09/23 10:00:37 POST-LIST-200 PostListHandler.pm get_all_post_list() END
+[INFO] 2025/09/23 10:02:01 POST-LIST-200 delete_post.pl START
+[INFO] 2025/09/23 10:02:01 POST-LIST-200 PostListHandler.pm delete_post_list() START
+[INFO] 2025/09/23 10:02:01 POST-LIST-200 PostListHandler.pm get_all_post_list() START
+[ERROR] 2025/09/23 10:02:01 POST-LIST-200 PostListHandler.pm NOT FOUND POST LIST FILE at /usr/local/apache2/cgi-bin/module/PostListHandler.pm line 23.
+[INFO] 2025/09/23 10:02:01 POST-LIST-200 PostListHandler.pm get_all_post_list() END
+[INFO] 2025/09/23 10:02:01 POST-LIST-200 delete_post.pl END
+[INFO] 2025/09/23 10:02:16 POST-LIST-100 post_list.cgi START
+[INFO] 2025/09/23 10:02:16 POST-LIST-200 PostListHandler.pm get_all_post_list() START
+[ERROR] 2025/09/23 10:02:16 POST-LIST-200 PostListHandler.pm NOT FOUND POST LIST FILE at /usr/local/apache2/cgi-bin/module/PostListHandler.pm line 23.
+[INFO] 2025/09/23 10:02:16 POST-LIST-200 PostListHandler.pm get_all_post_list() END
+[INFO] 2025/09/23 10:02:16 POST-LIST-100 post_list.cgi END
+[INFO] 2025/09/23 10:02:49 POST-LIST-100 post_list.cgi START
+[INFO] 2025/09/23 10:02:49 POST-LIST-200 PostListHandler.pm get_all_post_list() START
+[INFO] 2025/09/23 10:02:49 POST-LIST-200 PostListHandler.pm get_all_post_list() END
+[INFO] 2025/09/23 10:02:49 POST-LIST-100 post_list.cgi END
+[INFO] 2025/09/23 10:02:51 POST-LIST-200 delete_post.pl START
+[INFO] 2025/09/23 10:02:51 POST-LIST-200 PostListHandler.pm delete_post_list() START
+[INFO] 2025/09/23 10:02:51 POST-LIST-200 PostListHandler.pm get_all_post_list() START
+[INFO] 2025/09/23 10:02:51 POST-LIST-200 PostListHandler.pm get_all_post_list() END
+[INFO] 2025/09/23 10:02:51 POST-LIST-200 PostListHandler.pm delete_post_list() END
+[INFO] 2025/09/23 10:02:51 POST-LIST-200 delete_post.pl END
+[INFO] 2025/09/23 10:02:51 POST-LIST-100 post_list.cgi START
+[INFO] 2025/09/23 10:02:51 POST-LIST-200 PostListHandler.pm get_all_post_list() START
+[INFO] 2025/09/23 10:02:51 POST-LIST-200 PostListHandler.pm get_all_post_list() END
+[INFO] 2025/09/23 10:02:51 POST-LIST-100 post_list.cgi END
+[INFO] 2025/09/23 10:06:09 POST-LIST-100 new_post.cgi START
+[INFO] 2025/09/23 10:06:09 POST-LIST-100 new_post.cgi END
+[INFO] 2025/09/23 10:26:25 post_list.cgi START
+[INFO] 2025/09/23 10:26:25 PostListHandler.pm get_all_post_list() START
+[INFO] 2025/09/23 10:26:25 PostListHandler.pm get_all_post_list() END
+[INFO] 2025/09/23 10:26:25 post_list.cgi END
+[INFO] 2025/09/23 10:27:05 delete_post.pl START
+[INFO] 2025/09/23 10:27:05 PostListHandler.pm delete_post_list() START
+[INFO] 2025/09/23 10:27:05 PostListHandler.pm get_all_post_list() START
+[INFO] 2025/09/23 10:27:05 PostListHandler.pm get_all_post_list() END
+[INFO] 2025/09/23 10:27:05 PostListHandler.pm delete_post_list() END
+[INFO] 2025/09/23 10:27:05 delete_post.pl END
+[INFO] 2025/09/23 10:27:05 post_list.cgi START
+[INFO] 2025/09/23 10:27:05 PostListHandler.pm get_all_post_list() START
+[INFO] 2025/09/23 10:27:05 PostListHandler.pm get_all_post_list() END
+[INFO] 2025/09/23 10:27:05 post_list.cgi END
+[INFO] 2025/09/23 10:27:16 new_post.cgi START
+[INFO] 2025/09/23 10:27:16 new_post.cgi END
+[INFO] 2025/09/23 10:27:20 post_list.cgi START
+[INFO] 2025/09/23 10:27:20 PostListHandler.pm get_all_post_list() START
+[INFO] 2025/09/23 10:27:20 PostListHandler.pm get_all_post_list() END
+[INFO] 2025/09/23 10:27:20 post_list.cgi END
+[INFO] 2025/09/23 10:27:22 new_post.cgi START
+[INFO] 2025/09/23 10:27:22 new_post.cgi END
+[INFO] 2025/09/23 10:31:21 new_post.pl START
+[INFO] 2025/09/23 10:31:21 PostListHandler.pm delete_post_list() START
+[INFO] 2025/09/23 10:31:21 PostListHandler.pm delete_post_list() END
+[INFO] 2025/09/23 10:31:22 new_post.cgi START
+[INFO] 2025/09/23 10:31:22 new_post.cgi END
+[INFO] 2025/09/23 10:31:27 post_list.cgi START
+[INFO] 2025/09/23 10:31:27 PostListHandler.pm get_all_post_list() START
+[INFO] 2025/09/23 10:31:27 PostListHandler.pm get_all_post_list() END
+[INFO] 2025/09/23 10:31:27 post_list.cgi END
+[INFO] 2025/09/23 10:31:28 new_post.cgi START
+[INFO] 2025/09/23 10:31:28 new_post.cgi END
+[INFO] 2025/09/23 10:31:31 new_post.pl START
+[INFO] 2025/09/23 10:31:31 PostListHandler.pm delete_post_list() START
+[INFO] 2025/09/23 10:31:31 PostListHandler.pm delete_post_list() END
+[INFO] 2025/09/23 10:31:31 new_post.cgi START
+[INFO] 2025/09/23 10:31:31 new_post.cgi END
+[INFO] 2025/09/23 10:33:15 new_post.pl START
+[INFO] 2025/09/23 10:33:15 PostListIdCountHandler.pm get_post_list_current_id() START
+[ERROR] 2025/09/23 10:33:15 PostListHandler.pm NOT FOUND POST LIST ID COUNT FILE at /usr/local/apache2/cgi-bin/module/PostListIdCountHandler.pm line 24.
+[INFO] 2025/09/23 10:33:15 PostListIdCountHandler.pm get_post_list_current_id() END
+[INFO] 2025/09/23 10:33:15 new_post.cgi START
+[INFO] 2025/09/23 10:33:15 new_post.cgi END
+[INFO] 2025/09/23 10:35:00 new_post.pl START
+[INFO] 2025/09/23 10:35:00 PostListIdCountHandler.pm get_post_list_current_id() START
+[ERROR] 2025/09/23 10:35:00 PostListHandler.pm NOT FOUND POST LIST ID COUNT FILE at /usr/local/apache2/cgi-bin/module/PostListIdCountHandler.pm line 24.
+[INFO] 2025/09/23 10:35:00 PostListIdCountHandler.pm get_post_list_current_id() END
+[INFO] 2025/09/23 10:35:21 new_post.pl START
+[INFO] 2025/09/23 10:35:21 PostListIdCountHandler.pm get_post_list_current_id() START
+[ERROR] 2025/09/23 10:35:21 PostListHandler.pm NOT FOUND POST LIST ID COUNT FILE at /usr/local/apache2/cgi-bin/module/PostListIdCountHandler.pm line 24.
+[INFO] 2025/09/23 10:35:21 PostListIdCountHandler.pm get_post_list_current_id() END
+[INFO] 2025/09/23 10:35:42 post_list.cgi START
+[INFO] 2025/09/23 10:35:42 PostListHandler.pm get_all_post_list() START
+[INFO] 2025/09/23 10:35:42 PostListHandler.pm get_all_post_list() END
+[INFO] 2025/09/23 10:35:42 post_list.cgi END
+[INFO] 2025/09/23 10:35:43 new_post.cgi START
+[INFO] 2025/09/23 10:35:43 new_post.cgi END
+[INFO] 2025/09/23 10:38:29 new_post.pl START
+[INFO] 2025/09/23 10:38:29 PostListIdCountHandler.pm get_post_list_current_id() START
+[ERROR] 2025/09/23 10:38:29 PostListHandler.pm NOT FOUND POST LIST ID COUNT FILE at /usr/local/apache2/cgi-bin/module/PostListIdCountHandler.pm line 24.
+[INFO] 2025/09/23 10:38:29 PostListIdCountHandler.pm get_post_list_current_id() END
+[INFO] 2025/09/23 10:38:29 new_post.pl END
+[INFO] 2025/09/23 12:04:40 post_list.cgi START
+[INFO] 2025/09/23 12:04:40 PostListHandler.pm get_all_post_list() START
+[INFO] 2025/09/23 12:04:40 PostListHandler.pm get_all_post_list() END
+[INFO] 2025/09/23 12:04:40 post_list.cgi END
+[INFO] 2025/09/23 12:04:42 new_post.cgi START
+[INFO] 2025/09/23 12:04:42 new_post.cgi END
+[INFO] 2025/09/23 12:04:45 new_post.pl START
+[INFO] 2025/09/23 12:04:45 PostListIdCountHandler.pm get_post_list_current_id() START
+[INFO] 2025/09/23 12:04:45 PostListIdCountHandler.pm get_post_list_current_id() END
+[INFO] 2025/09/23 12:04:45 new_post_validation.pm validate() START
+[NOTICE] 2025/09/23 12:04:45 new_post_validation NOT PASS EMPTY CHECK
+[INFO] 2025/09/23 12:04:45 new_post_validation.pm validate() END
+[INFO] 2025/09/23 12:04:45 new_post.cgi START
+[INFO] 2025/09/23 12:04:45 new_post.cgi END
+[INFO]   2025/09/23 12:05:26 new_post.pl START
+[INFO]   2025/09/23 12:05:26 PostListIdCountHandler.pm get_post_list_current_id() START
+[INFO]   2025/09/23 12:05:26 PostListIdCountHandler.pm get_post_list_current_id() END
+[INFO]   2025/09/23 12:05:26 new_post_validation.pm validate() START
+[NOTICE] 2025/09/23 12:05:26 new_post_validation NOT PASS EMPTY CHECK
+[INFO]   2025/09/23 12:05:26 new_post_validation.pm validate() END
+[INFO]   2025/09/23 12:05:26 new_post.cgi START
+[INFO]   2025/09/23 12:05:26 new_post.cgi END
+[INFO]   2025/09/23 12:05:45 new_post.pl START
+[INFO]   2025/09/23 12:05:45 PostListIdCountHandler.pm get_post_list_current_id() START
+[INFO]   2025/09/23 12:05:45 PostListIdCountHandler.pm get_post_list_current_id() END
+[INFO]   2025/09/23 12:05:45 new_post_validation.pm validate() START
+[NOTICE] 2025/09/23 12:05:45 new_post_validation NOT PASS EMPTY CHECK
+[INFO]   2025/09/23 12:05:45 new_post_validation.pm validate() END
+[INFO]   2025/09/23 12:05:45 new_post.cgi START
+[INFO]   2025/09/23 12:05:45 new_post.cgi END
+[INFO]   2025/09/23 12:05:52 new_post.pl START
+[INFO]   2025/09/23 12:05:52 PostListIdCountHandler.pm get_post_list_current_id() START
+[INFO]   2025/09/23 12:05:52 PostListIdCountHandler.pm get_post_list_current_id() END
+[INFO]   2025/09/23 12:05:52 new_post_validation.pm validate() START
+[NOTICE] 2025/09/23 12:05:52 new_post_validation NOT PASS EMPTY CHECK
+[INFO]   2025/09/23 12:05:52 new_post_validation.pm validate() END
+[INFO]   2025/09/23 12:05:52 new_post.cgi START
+[INFO]   2025/09/23 12:05:52 new_post.cgi END
+[INFO]   2025/09/23 12:09:16 new_post.pl START
+[INFO]   2025/09/23 12:09:16 PostListIdCountHandler.pm get_post_list_current_id() START
+[INFO]   2025/09/23 12:09:16 PostListIdCountHandler.pm get_post_list_current_id() END
+[INFO]   2025/09/23 12:09:16 new_post_validation.pm validate() START
+[NOTICE] 2025/09/23 12:09:16 new_post_validation NOT PASS CHARACTER LIMIT CHECK
+[INFO]   2025/09/23 12:09:16 new_post_validation.pm validate() END
+[INFO]   2025/09/23 12:09:16 new_post.cgi START
+[INFO]   2025/09/23 12:09:16 new_post.cgi END
+[INFO]   2025/09/23 12:09:24 new_post.pl START
+[INFO]   2025/09/23 12:09:24 PostListIdCountHandler.pm get_post_list_current_id() START
+[INFO]   2025/09/23 12:09:24 PostListIdCountHandler.pm get_post_list_current_id() END
+[INFO]   2025/09/23 12:09:24 new_post_validation.pm validate() START
+[NOTICE] 2025/09/23 12:09:24 new_post_validation NOT PASS EMPTY CHECK
+[INFO]   2025/09/23 12:09:24 new_post_validation.pm validate() END
+[INFO]   2025/09/23 12:09:24 new_post.cgi START
+[INFO]   2025/09/23 12:09:24 new_post.cgi END
+[INFO]   2025/09/23 12:09:41 new_post.pl START
+[INFO]   2025/09/23 12:09:41 PostListIdCountHandler.pm get_post_list_current_id() START
+[INFO]   2025/09/23 12:09:41 PostListIdCountHandler.pm get_post_list_current_id() END
+[INFO]   2025/09/23 12:09:41 new_post_validation.pm validate() START
+[NOTICE] 2025/09/23 12:09:41 new_post_validation NOT PASS CHARACTER LIMIT CHECK
+[INFO]   2025/09/23 12:09:41 new_post_validation.pm validate() END
+[INFO]   2025/09/23 12:09:41 new_post.cgi START
+[INFO]   2025/09/23 12:09:41 new_post.cgi END
+[INFO]   2025/09/23 12:10:13 new_post.pl START
+[INFO]   2025/09/23 12:10:13 PostListIdCountHandler.pm get_post_list_current_id() START
+[INFO]   2025/09/23 12:10:13 PostListIdCountHandler.pm get_post_list_current_id() END
+[INFO]   2025/09/23 12:10:13 new_post_validation.pm validate() START
+[NOTICE] 2025/09/23 12:10:13 new_post_validation NOT PASS DUPLICATE POST ID CHECK
+[INFO]   2025/09/23 12:10:13 new_post_validation.pm validate() END
+[INFO]   2025/09/23 12:10:13 new_post.cgi START
+[INFO]   2025/09/23 12:10:13 new_post.cgi END
+[INFO]   2025/09/23 12:14:49 new_post.pl START
+[INFO]   2025/09/23 12:14:49 PostListIdCountHandler.pm get_post_list_current_id() START
+[INFO]   2025/09/23 12:14:49 PostListIdCountHandler.pm get_post_list_current_id() END
+[INFO]   2025/09/23 12:14:49 new_post_validation.pm validate() START
+[NOTICE] 2025/09/23 12:14:49 new_post_validation NOT PASS DUPLICATE POST ID CHECK
+[INFO]   2025/09/23 12:14:49 new_post_validation.pm validate() END
+[INFO]   2025/09/23 12:14:49 new_post.pl END
+[INFO]   2025/09/23 12:14:49 new_post.cgi START
+[INFO]   2025/09/23 12:14:49 new_post.cgi END
+[INFO]   2025/09/23 12:16:55 new_post.pl START
+[INFO]   2025/09/23 12:16:55 PostListIdCountHandler.pm get_post_list_current_id() START
+[INFO]   2025/09/23 12:16:55 PostListIdCountHandler.pm get_post_list_current_id() END
+[INFO]   2025/09/23 12:16:55 new_post_validation.pm validate() START
+[INFO]   2025/09/23 12:16:55 new_post_validation.pm validate() END
+[INFO]   2025/09/23 12:16:55 PostListHandler.pm register_new_post() START
+[ERROR]  2025/09/23 12:16:55 PostListHandler.pm NOT FOUND POST LIST FILE
+[INFO]   2025/09/23 12:16:55 PostListHandler.pm register_new_post() END
+[INFO]   2025/09/23 12:16:55 new_post.cgi START
+[INFO]   2025/09/23 12:16:55 new_post.cgi END
+[INFO]   2025/09/23 12:18:42 new_post.pl START
+[INFO]   2025/09/23 12:18:42 PostListIdCountHandler.pm get_post_list_current_id() START
+[INFO]   2025/09/23 12:18:42 PostListIdCountHandler.pm get_post_list_current_id() END
+[INFO]   2025/09/23 12:18:42 new_post_validation.pm validate() START
+[INFO]   2025/09/23 12:18:42 new_post_validation.pm validate() END
+[INFO]   2025/09/23 12:18:42 PostListHandler.pm register_new_post() START
+[ERROR]  2025/09/23 12:18:42 PostListHandler.pm NOT FOUND POST LIST FILE
+[INFO]   2025/09/23 12:18:42 PostListHandler.pm register_new_post() END
+[INFO]   2025/09/23 12:20:02 post_list.cgi START
+[INFO]   2025/09/23 12:20:02 PostListHandler.pm get_all_post_list() START
+[INFO]   2025/09/23 12:20:02 PostListHandler.pm get_all_post_list() END
+[INFO]   2025/09/23 12:20:02 post_list.cgi END
+[INFO]   2025/09/23 12:20:03 new_post.cgi START
+[INFO]   2025/09/23 12:20:03 new_post.cgi END
+[INFO]   2025/09/23 12:23:10 new_post.pl START
+[INFO]   2025/09/23 12:23:10 PostListIdCountHandler.pm get_post_list_current_id() START
+[INFO]   2025/09/23 12:23:10 PostListIdCountHandler.pm get_post_list_current_id() END
+[INFO]   2025/09/23 12:23:10 new_post_validation.pm validate() START
+[INFO]   2025/09/23 12:23:10 new_post_validation.pm validate() END
+[INFO]   2025/09/23 12:23:10 PostListHandler.pm register_new_post() START
+[INFO]   2025/09/23 12:23:10 PostListHandler.pm register_new_post() END
+[INFO]   2025/09/23 12:23:10 PostListIdCountHandler.pm count_up_post_list_id() START
+[INFO]   2025/09/23 12:23:10 PostListIdCountHandler.pm get_post_list_current_id() START
+[INFO]   2025/09/23 12:23:10 PostListIdCountHandler.pm get_post_list_current_id() END
+[ERROR]  2025/09/23 12:23:10 PostListIdCountHandler.pm NOT FOUND POST LIST ID COUNT FILE at /usr/local/apache2/cgi-bin/module/PostListIdCountHandler.pm line 73.
+[INFO]   2025/09/23 12:23:10 PostListIdCountHandler.pm count_up_post_list_id() END
+[INFO]   2025/09/23 12:23:10 new_post.pl END
+[INFO]   2025/09/23 12:23:55 post_list.cgi START
+[INFO]   2025/09/23 12:23:55 PostListHandler.pm get_all_post_list() START
+[INFO]   2025/09/23 12:23:55 PostListHandler.pm get_all_post_list() END
+[INFO]   2025/09/23 12:23:55 post_list.cgi END
+[INFO]   2025/09/23 12:23:59 new_post.cgi START
+[INFO]   2025/09/23 12:23:59 new_post.cgi END
+[INFO]   2025/09/23 12:24:23 new_post.pl START
+[INFO]   2025/09/23 12:24:23 PostListIdCountHandler.pm get_post_list_current_id() START
+[INFO]   2025/09/23 12:24:23 PostListIdCountHandler.pm get_post_list_current_id() END
+[INFO]   2025/09/23 12:24:23 new_post_validation.pm validate() START
+[INFO]   2025/09/23 12:24:23 new_post_validation.pm validate() END
+[INFO]   2025/09/23 12:24:23 PostListHandler.pm register_new_post() START
+[INFO]   2025/09/23 12:24:23 PostListHandler.pm register_new_post() END
+[INFO]   2025/09/23 12:24:23 PostListIdCountHandler.pm count_up_post_list_id() START
+[INFO]   2025/09/23 12:24:23 PostListIdCountHandler.pm get_post_list_current_id() START
+[INFO]   2025/09/23 12:24:23 PostListIdCountHandler.pm get_post_list_current_id() END
+[INFO]   2025/09/23 12:24:23 PostListIdCountHandler.pm count_up_post_list_id() END
+[INFO]   2025/09/23 12:24:23 new_post.pl END
+[INFO]   2025/09/23 12:24:23 post_list.cgi START
+[INFO]   2025/09/23 12:24:23 PostListHandler.pm get_all_post_list() START
+[INFO]   2025/09/23 12:24:23 PostListHandler.pm get_all_post_list() END
+[INFO]   2025/09/23 12:24:23 post_list.cgi END
+[INFO]   2025/09/23 13:25:49 post_list.cgi START
+[INFO]   2025/09/23 13:25:49 PostListHandler.pm get_all_post_list() START
+[INFO]   2025/09/23 13:25:49 PostListHandler.pm check_line_count() START
+[ERROR]  2025/09/23 13:25:49 PostListHandler.pm check_line_count() END
+[ERROR]  2025/09/23 13:25:49 1投稿一覧ファイルの行数が不正です
+[INFO]   2025/09/23 13:25:49 PostListHandler.pm get_all_post_list() END
+[INFO]   2025/09/23 13:25:49 post_list.cgi END
+[INFO]   2025/09/23 13:56:57 post_list.cgi START
+[INFO]   2025/09/23 13:56:57 PostListHandler.pm get_all_post_list() START
+[INFO]   2025/09/23 13:56:57 PostListHandler.pm check_line_count() START
+[ERROR]  2025/09/23 13:56:57 PostListHandler.pm check_line_count() ERROR CHECK LINE COUNT
+[ERROR]  2025/09/23 13:56:57 投稿一覧ファイルの行数が不正です
+[INFO]   2025/09/23 13:56:57 PostListHandler.pm get_all_post_list() END
+[INFO]   2025/09/23 13:56:57 post_list.cgi END
+[INFO]   2025/09/23 13:56:59 post_list.cgi START
+[INFO]   2025/09/23 13:56:59 PostListHandler.pm get_all_post_list() START
+[INFO]   2025/09/23 13:56:59 PostListHandler.pm check_line_count() START
+[ERROR]  2025/09/23 13:56:59 PostListHandler.pm check_line_count() ERROR CHECK LINE COUNT
+[ERROR]  2025/09/23 13:56:59 投稿一覧ファイルの行数が不正です
+[INFO]   2025/09/23 13:56:59 PostListHandler.pm get_all_post_list() END
+[INFO]   2025/09/23 13:56:59 post_list.cgi END
+[INFO]   2025/09/23 13:57:26 post_list.cgi START
+[INFO]   2025/09/23 13:57:26 PostListHandler.pm get_all_post_list() START
+[INFO]   2025/09/23 13:57:26 PostListHandler.pm check_line_count() START
+[ERROR]  2025/09/23 13:57:26 PostListHandler.pm check_line_count() ERROR CHECK LINE COUNT
+[ERROR]  2025/09/23 13:57:26 投稿一覧ファイルの行数が不正です
+[INFO]   2025/09/23 13:57:26 PostListHandler.pm get_all_post_list() END
+[INFO]   2025/09/23 13:57:26 post_list.cgi END
+[INFO]   2025/09/23 13:57:32 post_list.cgi START
+[INFO]   2025/09/23 13:57:32 PostListHandler.pm get_all_post_list() START
+[INFO]   2025/09/23 13:57:32 PostListHandler.pm check_line_count() START
+[ERROR]  2025/09/23 13:57:32 PostListHandler.pm check_line_count() ERROR CHECK LINE COUNT
+[ERROR]  2025/09/23 13:57:32 投稿一覧ファイルの行数が不正です
+[INFO]   2025/09/23 13:57:32 PostListHandler.pm get_all_post_list() END
+[INFO]   2025/09/23 13:57:32 post_list.cgi END
+[INFO]   2025/09/23 14:00:38 post_list.cgi START
+[INFO]   2025/09/23 14:00:38 PostListHandler.pm get_all_post_list() START
+[INFO]   2025/09/23 14:00:38 PostListHandler.pm check_line_count() START
+[ERROR]  2025/09/23 14:00:38 PostListHandler.pm check_line_count() ERROR CHECK LINE COUNT
+[INFO]   2025/09/23 14:00:38 PostListHandler.pm get_all_post_list() END
+[INFO]   2025/09/23 14:00:38 post_list.cgi END
+[INFO]   2025/09/23 14:06:00 post_list.cgi START
+[INFO]   2025/09/23 14:06:00 PostListHandler.pm get_all_post_list() START
+[INFO]   2025/09/23 14:06:00 PostListHandler.pm check_line_count() START
+[ERROR]  2025/09/23 14:06:00 PostListHandler.pm check_line_count() ERROR CHECK LINE COUNT
+[INFO]   2025/09/23 14:06:00 PostListHandler.pm get_all_post_list() END
+[INFO]   2025/09/23 14:06:00 post_list.cgi END
+[INFO]   2025/09/23 14:06:01 post_list.cgi START
+[INFO]   2025/09/23 14:06:01 PostListHandler.pm get_all_post_list() START
+[INFO]   2025/09/23 14:06:01 PostListHandler.pm check_line_count() START
+[ERROR]  2025/09/23 14:06:01 PostListHandler.pm check_line_count() ERROR CHECK LINE COUNT
+[INFO]   2025/09/23 14:06:01 PostListHandler.pm get_all_post_list() END
+[INFO]   2025/09/23 14:06:01 post_list.cgi END
+[INFO]   2025/09/23 17:12:39 post_list.cgi START
+[INFO]   2025/09/23 17:12:39 PostListHandler.pm get_all_post_list() START
+[INFO]   2025/09/23 17:12:39 PostListHandler.pm check_line_count() START
+[ERROR]  2025/09/23 17:12:39 PostListHandler.pm check_line_count() ERROR CHECK LINE COUNT
+[INFO]   2025/09/23 17:12:39 PostListHandler.pm check_line_count() END
+[INFO]   2025/09/23 17:12:39 PostListHandler.pm get_all_post_list() END
+[INFO]   2025/09/23 17:12:39 post_list.cgi END

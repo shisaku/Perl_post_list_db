@@ -1,0 +1,12 @@
+[INFO]   2025/09/29 20:36:30 post_list.cgi START
+[INFO]   2025/09/29 20:36:30 PostListHandler.pm get_all_post_list() START
+[INFO]   2025/09/29 20:36:30 PostListHandler.pm check_item_count() START
+[INFO]   2025/09/29 20:36:30 PostListHandler.pm check_item_count() END
+[INFO]   2025/09/29 20:36:30 PostListHandler.pm check_item_count() START
+[INFO]   2025/09/29 20:36:30 PostListHandler.pm check_item_count() END
+[INFO]   2025/09/29 20:36:30 PostListHandler.pm check_item_count() START
+[INFO]   2025/09/29 20:36:30 PostListHandler.pm check_item_count() END
+[INFO]   2025/09/29 20:36:30 PostListHandler.pm check_line_count() START
+[INFO]   2025/09/29 20:36:30 PostListHandler.pm check_line_count() END
+[INFO]   2025/09/29 20:36:30 PostListHandler.pm get_all_post_list() END
+[INFO]   2025/09/29 20:36:30 post_list.cgi END

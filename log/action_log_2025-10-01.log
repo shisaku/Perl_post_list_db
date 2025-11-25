@@ -1,0 +1,50 @@
+[INFO]   2025/10/01 22:42:31 post_list.cgi START
+[INFO]   2025/10/01 22:42:31 PostListHandler.pm get_all_post_list() START
+[INFO]   2025/10/01 22:42:31 DBHandler.pm db_connect() START
+[INFO]   2025/10/01 22:42:31 PostListHandler.pm get_all_post_list() END
+[INFO]   2025/10/01 22:42:31 post_list.cgi END
+[INFO]   2025/10/01 22:42:45 new_post.cgi START
+[INFO]   2025/10/01 22:42:45 new_post.cgi END
+[INFO]   2025/10/01 22:42:48 new_post.pl START
+[INFO]   2025/10/01 22:42:48 PostListIdCountHandler.pm get_post_list_current_id() START
+[INFO]   2025/10/01 22:42:48 PostListIdCountHandler.pm get_post_list_current_id() END
+[INFO]   2025/10/01 22:42:48 new_post_validation.pm validate() START
+[NOTICE] 2025/10/01 22:42:48 new_post_validation.pm validate() NOT PASS EMPTY CHECK
+[INFO]   2025/10/01 22:42:48 new_post_validation.pm validate() END
+[INFO]   2025/10/01 22:42:48 new_post.pl END
+[INFO]   2025/10/01 22:42:48 new_post.cgi START
+[INFO]   2025/10/01 22:42:48 new_post.cgi END
+[INFO]   2025/10/01 22:42:49 post_list.cgi START
+[INFO]   2025/10/01 22:42:49 PostListHandler.pm get_all_post_list() START
+[INFO]   2025/10/01 22:42:49 DBHandler.pm db_connect() START
+[INFO]   2025/10/01 22:42:49 PostListHandler.pm get_all_post_list() END
+[INFO]   2025/10/01 22:42:49 post_list.cgi END
+[INFO]   2025/10/01 22:42:50 new_post.cgi START
+[INFO]   2025/10/01 22:42:50 new_post.cgi END
+[INFO]   2025/10/01 22:42:53 new_post.pl START
+[INFO]   2025/10/01 22:42:53 PostListIdCountHandler.pm get_post_list_current_id() START
+[INFO]   2025/10/01 22:42:53 PostListIdCountHandler.pm get_post_list_current_id() END
+[INFO]   2025/10/01 22:42:53 new_post_validation.pm validate() START
+[INFO]   2025/10/01 22:42:53 new_post_validation.pm validate() END
+[INFO]   2025/10/01 22:42:53 PostListHandler.pm register_new_post() START
+[INFO]   2025/10/01 22:42:53 PostListHandler.pm register_new_post() END
+[INFO]   2025/10/01 22:42:53 PostListIdCountHandler.pm count_up_post_list_id() START
+[INFO]   2025/10/01 22:42:53 PostListIdCountHandler.pm get_post_list_current_id() START
+[INFO]   2025/10/01 22:42:53 PostListIdCountHandler.pm get_post_list_current_id() END
+[INFO]   2025/10/01 22:42:53 PostListIdCountHandler.pm count_up_post_list_id() END
+[INFO]   2025/10/01 22:42:53 new_post.pl END
+[INFO]   2025/10/01 22:42:53 post_list.cgi START
+[INFO]   2025/10/01 22:42:53 PostListHandler.pm get_all_post_list() START
+[INFO]   2025/10/01 22:42:53 DBHandler.pm db_connect() START
+[INFO]   2025/10/01 22:42:53 PostListHandler.pm get_all_post_list() END
+[INFO]   2025/10/01 22:42:53 post_list.cgi END
+[INFO]   2025/10/01 22:44:06 post_list.cgi START
+[INFO]   2025/10/01 22:44:06 PostListHandler.pm get_all_post_list() START
+[INFO]   2025/10/01 22:44:06 DBHandler.pm db_connect() START
+[INFO]   2025/10/01 22:44:06 PostListHandler.pm get_all_post_list() END
+[INFO]   2025/10/01 22:44:06 post_list.cgi END
+[INFO]   2025/10/01 22:44:07 post_list.cgi START
+[INFO]   2025/10/01 22:44:07 PostListHandler.pm get_all_post_list() START
+[INFO]   2025/10/01 22:44:07 DBHandler.pm db_connect() START
+[INFO]   2025/10/01 22:44:07 PostListHandler.pm get_all_post_list() END
+[INFO]   2025/10/01 22:44:07 post_list.cgi END

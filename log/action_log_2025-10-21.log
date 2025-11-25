@@ -1,0 +1,194 @@
+[INFO]   2025/10/21 21:43:05 post_list.cgi START
+[INFO]   2025/10/21 21:43:05 PostListHandler.pm get_all_post_list() START
+[INFO]   2025/10/21 21:43:05 DBHandler.pm db_connect() START
+[INFO]   2025/10/21 21:43:05 PostListHandler.pm get_all_post_list() END
+[ERROR]  2025/10/21 21:43:05 DBHandler.pm db_connect() FAILED DB DISCONNECT
+[INFO]   2025/10/21 21:43:05 post_list.cgi END
+[INFO]   2025/10/21 21:46:20 new_post.cgi START
+[INFO]   2025/10/21 21:46:20 new_post.cgi END
+[INFO]   2025/10/21 21:46:21 post_list.cgi START
+[INFO]   2025/10/21 21:46:21 PostListHandler.pm get_all_post_list() START
+[INFO]   2025/10/21 21:46:21 DBHandler.pm db_connect() START
+[INFO]   2025/10/21 21:46:21 PostListHandler.pm get_all_post_list() END
+[ERROR]  2025/10/21 21:46:21 DBHandler.pm db_connect() FAILED DB DISCONNECT
+[INFO]   2025/10/21 21:46:21 post_list.cgi END
+[INFO]   2025/10/21 21:46:35 new_post.cgi START
+[INFO]   2025/10/21 21:46:35 new_post.cgi END
+[INFO]   2025/10/21 21:46:41 new_post.pl START
+[INFO]   2025/10/21 21:46:41 new_post_validation.pm validate() START
+[INFO]   2025/10/21 21:46:41 new_post_validation.pm validate() END
+[INFO]   2025/10/21 21:46:41 PostListHandler.pm register_new_post() START
+[INFO]   2025/10/21 21:46:41 DBHandler.pm db_connect() START
+[INFO]   2025/10/21 21:46:42 PostListHandler.pm register_new_post() END
+[ERROR]  2025/10/21 21:46:42 DBHandler.pm db_connect() FAILED DB DISCONNECT
+[INFO]   2025/10/21 21:46:42 PostListIdCountHandler.pm count_up_post_list_id() START
+[INFO]   2025/10/21 21:46:42 PostListIdCountHandler.pm get_post_list_current_id() START
+[INFO]   2025/10/21 21:46:42 PostListIdCountHandler.pm get_post_list_current_id() END
+[INFO]   2025/10/21 21:46:42 PostListIdCountHandler.pm count_up_post_list_id() END
+[INFO]   2025/10/21 21:46:42 new_post.pl END
+[INFO]   2025/10/21 21:46:42 post_list.cgi START
+[INFO]   2025/10/21 21:46:42 PostListHandler.pm get_all_post_list() START
+[INFO]   2025/10/21 21:46:42 DBHandler.pm db_connect() START
+[INFO]   2025/10/21 21:46:42 PostListHandler.pm get_all_post_list() END
+[ERROR]  2025/10/21 21:46:42 DBHandler.pm db_connect() FAILED DB DISCONNECT
+[INFO]   2025/10/21 21:46:42 post_list.cgi END
+[INFO]   2025/10/21 21:46:46 new_post.cgi START
+[INFO]   2025/10/21 21:46:46 new_post.cgi END
+[INFO]   2025/10/21 21:46:58 new_post.pl START
+[INFO]   2025/10/21 21:46:58 new_post_validation.pm validate() START
+[INFO]   2025/10/21 21:46:58 new_post_validation.pm validate() END
+[INFO]   2025/10/21 21:46:58 PostListHandler.pm register_new_post() START
+[INFO]   2025/10/21 21:46:58 DBHandler.pm db_connect() START
+[INFO]   2025/10/21 21:46:58 PostListHandler.pm register_new_post() END
+[ERROR]  2025/10/21 21:46:58 DBHandler.pm db_connect() FAILED DB DISCONNECT
+[INFO]   2025/10/21 21:46:58 PostListIdCountHandler.pm count_up_post_list_id() START
+[INFO]   2025/10/21 21:46:58 PostListIdCountHandler.pm get_post_list_current_id() START
+[INFO]   2025/10/21 21:46:58 PostListIdCountHandler.pm get_post_list_current_id() END
+[INFO]   2025/10/21 21:46:58 PostListIdCountHandler.pm count_up_post_list_id() END
+[INFO]   2025/10/21 21:46:58 new_post.pl END
+[INFO]   2025/10/21 21:46:58 post_list.cgi START
+[INFO]   2025/10/21 21:46:58 PostListHandler.pm get_all_post_list() START
+[INFO]   2025/10/21 21:46:58 DBHandler.pm db_connect() START
+[INFO]   2025/10/21 21:46:58 PostListHandler.pm get_all_post_list() END
+[ERROR]  2025/10/21 21:46:58 DBHandler.pm db_connect() FAILED DB DISCONNECT
+[INFO]   2025/10/21 21:46:58 post_list.cgi END
+[INFO]   2025/10/21 21:46:59 new_post.cgi START
+[INFO]   2025/10/21 21:46:59 new_post.cgi END
+[INFO]   2025/10/21 21:47:12 new_post.pl START
+[INFO]   2025/10/21 21:47:12 new_post_validation.pm validate() START
+[INFO]   2025/10/21 21:47:12 new_post_validation.pm validate() END
+[INFO]   2025/10/21 21:47:12 PostListHandler.pm register_new_post() START
+[INFO]   2025/10/21 21:47:12 DBHandler.pm db_connect() START
+[INFO]   2025/10/21 21:47:12 PostListHandler.pm register_new_post() END
+[ERROR]  2025/10/21 21:47:12 DBHandler.pm db_connect() FAILED DB DISCONNECT
+[INFO]   2025/10/21 21:47:12 PostListIdCountHandler.pm count_up_post_list_id() START
+[INFO]   2025/10/21 21:47:12 PostListIdCountHandler.pm get_post_list_current_id() START
+[INFO]   2025/10/21 21:47:12 PostListIdCountHandler.pm get_post_list_current_id() END
+[INFO]   2025/10/21 21:47:12 PostListIdCountHandler.pm count_up_post_list_id() END
+[INFO]   2025/10/21 21:47:12 new_post.pl END
+[INFO]   2025/10/21 21:47:12 post_list.cgi START
+[INFO]   2025/10/21 21:47:12 PostListHandler.pm get_all_post_list() START
+[INFO]   2025/10/21 21:47:12 DBHandler.pm db_connect() START
+[INFO]   2025/10/21 21:47:12 PostListHandler.pm get_all_post_list() END
+[ERROR]  2025/10/21 21:47:12 DBHandler.pm db_connect() FAILED DB DISCONNECT
+[INFO]   2025/10/21 21:47:12 post_list.cgi END
+[INFO]   2025/10/21 21:47:13 new_post.cgi START
+[INFO]   2025/10/21 21:47:13 new_post.cgi END
+[INFO]   2025/10/21 21:47:21 new_post.pl START
+[INFO]   2025/10/21 21:47:21 new_post_validation.pm validate() START
+[INFO]   2025/10/21 21:47:21 new_post_validation.pm validate() END
+[INFO]   2025/10/21 21:47:21 PostListHandler.pm register_new_post() START
+[INFO]   2025/10/21 21:47:21 DBHandler.pm db_connect() START
+[INFO]   2025/10/21 21:47:21 PostListHandler.pm register_new_post() END
+[ERROR]  2025/10/21 21:47:21 DBHandler.pm db_connect() FAILED DB DISCONNECT
+[INFO]   2025/10/21 21:47:21 PostListIdCountHandler.pm count_up_post_list_id() START
+[INFO]   2025/10/21 21:47:21 PostListIdCountHandler.pm get_post_list_current_id() START
+[INFO]   2025/10/21 21:47:21 PostListIdCountHandler.pm get_post_list_current_id() END
+[INFO]   2025/10/21 21:47:21 PostListIdCountHandler.pm count_up_post_list_id() END
+[INFO]   2025/10/21 21:47:21 new_post.pl END
+[INFO]   2025/10/21 21:47:21 post_list.cgi START
+[INFO]   2025/10/21 21:47:21 PostListHandler.pm get_all_post_list() START
+[INFO]   2025/10/21 21:47:21 DBHandler.pm db_connect() START
+[INFO]   2025/10/21 21:47:21 PostListHandler.pm get_all_post_list() END
+[ERROR]  2025/10/21 21:47:21 DBHandler.pm db_connect() FAILED DB DISCONNECT
+[INFO]   2025/10/21 21:47:21 post_list.cgi END
+[INFO]   2025/10/21 21:48:26 new_post.cgi START
+[INFO]   2025/10/21 21:48:26 new_post.cgi END
+[INFO]   2025/10/21 21:48:58 new_post.pl START
+[INFO]   2025/10/21 21:48:58 new_post_validation.pm validate() START
+[INFO]   2025/10/21 21:48:58 new_post_validation.pm validate() END
+[INFO]   2025/10/21 21:48:58 PostListHandler.pm register_new_post() START
+[INFO]   2025/10/21 21:48:58 DBHandler.pm db_connect() START
+[INFO]   2025/10/21 21:48:58 PostListHandler.pm register_new_post() END
+[ERROR]  2025/10/21 21:48:58 DBHandler.pm db_connect() FAILED DB DISCONNECT
+[INFO]   2025/10/21 21:48:58 PostListIdCountHandler.pm count_up_post_list_id() START
+[INFO]   2025/10/21 21:48:58 PostListIdCountHandler.pm get_post_list_current_id() START
+[INFO]   2025/10/21 21:48:58 PostListIdCountHandler.pm get_post_list_current_id() END
+[INFO]   2025/10/21 21:48:58 PostListIdCountHandler.pm count_up_post_list_id() END
+[INFO]   2025/10/21 21:48:58 new_post.pl END
+[INFO]   2025/10/21 21:48:58 post_list.cgi START
+[INFO]   2025/10/21 21:48:58 PostListHandler.pm get_all_post_list() START
+[INFO]   2025/10/21 21:48:58 DBHandler.pm db_connect() START
+[INFO]   2025/10/21 21:48:58 PostListHandler.pm get_all_post_list() END
+[ERROR]  2025/10/21 21:48:58 DBHandler.pm db_connect() FAILED DB DISCONNECT
+[INFO]   2025/10/21 21:48:58 post_list.cgi END
+[INFO]   2025/10/21 21:48:59 new_post.cgi START
+[INFO]   2025/10/21 21:48:59 new_post.cgi END
+[INFO]   2025/10/21 21:49:01 new_post.pl START
+[INFO]   2025/10/21 21:49:01 new_post_validation.pm validate() START
+[INFO]   2025/10/21 21:49:01 new_post_validation.pm validate() END
+[INFO]   2025/10/21 21:49:01 PostListHandler.pm register_new_post() START
+[INFO]   2025/10/21 21:49:01 DBHandler.pm db_connect() START
+[INFO]   2025/10/21 21:49:01 PostListHandler.pm register_new_post() END
+[ERROR]  2025/10/21 21:49:01 DBHandler.pm db_connect() FAILED DB DISCONNECT
+[INFO]   2025/10/21 21:49:01 PostListIdCountHandler.pm count_up_post_list_id() START
+[INFO]   2025/10/21 21:49:01 PostListIdCountHandler.pm get_post_list_current_id() START
+[INFO]   2025/10/21 21:49:01 PostListIdCountHandler.pm get_post_list_current_id() END
+[INFO]   2025/10/21 21:49:01 PostListIdCountHandler.pm count_up_post_list_id() END
+[INFO]   2025/10/21 21:49:01 new_post.pl END
+[INFO]   2025/10/21 21:49:01 post_list.cgi START
+[INFO]   2025/10/21 21:49:01 PostListHandler.pm get_all_post_list() START
+[INFO]   2025/10/21 21:49:01 DBHandler.pm db_connect() START
+[INFO]   2025/10/21 21:49:01 PostListHandler.pm get_all_post_list() END
+[ERROR]  2025/10/21 21:49:01 DBHandler.pm db_connect() FAILED DB DISCONNECT
+[INFO]   2025/10/21 21:49:01 post_list.cgi END
+[INFO]   2025/10/21 21:49:02 new_post.cgi START
+[INFO]   2025/10/21 21:49:02 new_post.cgi END
+[INFO]   2025/10/21 21:49:03 new_post.pl START
+[INFO]   2025/10/21 21:49:03 new_post_validation.pm validate() START
+[INFO]   2025/10/21 21:49:03 new_post_validation.pm validate() END
+[INFO]   2025/10/21 21:49:03 PostListHandler.pm register_new_post() START
+[INFO]   2025/10/21 21:49:03 DBHandler.pm db_connect() START
+[INFO]   2025/10/21 21:49:03 PostListHandler.pm register_new_post() END
+[ERROR]  2025/10/21 21:49:03 DBHandler.pm db_connect() FAILED DB DISCONNECT
+[INFO]   2025/10/21 21:49:03 PostListIdCountHandler.pm count_up_post_list_id() START
+[INFO]   2025/10/21 21:49:03 PostListIdCountHandler.pm get_post_list_current_id() START
+[INFO]   2025/10/21 21:49:03 PostListIdCountHandler.pm get_post_list_current_id() END
+[INFO]   2025/10/21 21:49:03 PostListIdCountHandler.pm count_up_post_list_id() END
+[INFO]   2025/10/21 21:49:03 new_post.pl END
+[INFO]   2025/10/21 21:49:03 post_list.cgi START
+[INFO]   2025/10/21 21:49:03 PostListHandler.pm get_all_post_list() START
+[INFO]   2025/10/21 21:49:03 DBHandler.pm db_connect() START
+[INFO]   2025/10/21 21:49:03 PostListHandler.pm get_all_post_list() END
+[ERROR]  2025/10/21 21:49:03 DBHandler.pm db_connect() FAILED DB DISCONNECT
+[INFO]   2025/10/21 21:49:03 post_list.cgi END
+[INFO]   2025/10/21 21:49:04 new_post.cgi START
+[INFO]   2025/10/21 21:49:04 new_post.cgi END
+[INFO]   2025/10/21 21:49:06 new_post.pl START
+[INFO]   2025/10/21 21:49:06 new_post_validation.pm validate() START
+[INFO]   2025/10/21 21:49:06 new_post_validation.pm validate() END
+[INFO]   2025/10/21 21:49:06 PostListHandler.pm register_new_post() START
+[INFO]   2025/10/21 21:49:06 DBHandler.pm db_connect() START
+[INFO]   2025/10/21 21:49:06 PostListHandler.pm register_new_post() END
+[ERROR]  2025/10/21 21:49:06 DBHandler.pm db_connect() FAILED DB DISCONNECT
+[INFO]   2025/10/21 21:49:06 PostListIdCountHandler.pm count_up_post_list_id() START
+[INFO]   2025/10/21 21:49:06 PostListIdCountHandler.pm get_post_list_current_id() START
+[INFO]   2025/10/21 21:49:06 PostListIdCountHandler.pm get_post_list_current_id() END
+[INFO]   2025/10/21 21:49:06 PostListIdCountHandler.pm count_up_post_list_id() END
+[INFO]   2025/10/21 21:49:06 new_post.pl END
+[INFO]   2025/10/21 21:49:06 post_list.cgi START
+[INFO]   2025/10/21 21:49:06 PostListHandler.pm get_all_post_list() START
+[INFO]   2025/10/21 21:49:06 DBHandler.pm db_connect() START
+[INFO]   2025/10/21 21:49:06 PostListHandler.pm get_all_post_list() END
+[ERROR]  2025/10/21 21:49:06 DBHandler.pm db_connect() FAILED DB DISCONNECT
+[INFO]   2025/10/21 21:49:06 post_list.cgi END
+[INFO]   2025/10/21 21:49:07 new_post.cgi START
+[INFO]   2025/10/21 21:49:07 new_post.cgi END
+[INFO]   2025/10/21 21:49:09 new_post.pl START
+[INFO]   2025/10/21 21:49:09 new_post_validation.pm validate() START
+[INFO]   2025/10/21 21:49:09 new_post_validation.pm validate() END
+[INFO]   2025/10/21 21:49:09 PostListHandler.pm register_new_post() START
+[INFO]   2025/10/21 21:49:09 DBHandler.pm db_connect() START
+[INFO]   2025/10/21 21:49:09 PostListHandler.pm register_new_post() END
+[ERROR]  2025/10/21 21:49:09 DBHandler.pm db_connect() FAILED DB DISCONNECT
+[INFO]   2025/10/21 21:49:09 PostListIdCountHandler.pm count_up_post_list_id() START
+[INFO]   2025/10/21 21:49:09 PostListIdCountHandler.pm get_post_list_current_id() START
+[INFO]   2025/10/21 21:49:09 PostListIdCountHandler.pm get_post_list_current_id() END
+[INFO]   2025/10/21 21:49:09 PostListIdCountHandler.pm count_up_post_list_id() END
+[INFO]   2025/10/21 21:49:09 new_post.pl END
+[INFO]   2025/10/21 21:49:09 post_list.cgi START
+[INFO]   2025/10/21 21:49:09 PostListHandler.pm get_all_post_list() START
+[INFO]   2025/10/21 21:49:09 DBHandler.pm db_connect() START
+[INFO]   2025/10/21 21:49:09 PostListHandler.pm get_all_post_list() END
+[ERROR]  2025/10/21 21:49:09 DBHandler.pm db_connect() FAILED DB DISCONNECT
+[INFO]   2025/10/21 21:49:09 post_list.cgi END
