@@ -42,11 +42,11 @@ sub db_connect{
             }
         }
     };
+    LogHandler::output_info_log(Constants::LOG_MESSAGE_END_DB_CONNECT);
     return {
         result => Constants::TRUE,
         db_handler => $dbh  
     };
-    LogHandler::output_info_log(Constants::LOG_MESSAGE_END_DB_CONNECT);
 }
 #####################################################
 # DB接続解除
@@ -55,7 +55,7 @@ sub db_connect{
 #####################################################
 sub db_disconnect{
     eval{
-        my $dbh = @_;
+        my ($dbh) = @_;
         $dbh->disconnect();
     };
     if($@){

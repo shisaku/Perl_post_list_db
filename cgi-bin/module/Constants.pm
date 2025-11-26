@@ -87,13 +87,6 @@ use constant{
     LOG_MESSAGE_END_OPEN_NEW_POST => "new_post.cgi END",
     LOG_MESSAGE_START_REGISTER_POST => "new_post.pl START",
     LOG_MESSAGE_END_REGISTER_POST => "new_post.pl END",
-    # PostListIdCountHandler.pm
-    LOG_MESSAGE_START_GET_CURRENT_ID => "PostListIdCountHandler.pm get_post_list_current_id() START",
-    LOG_MESSAGE_END_GET_CURRENT_ID => "PostListIdCountHandler.pm get_post_list_current_id() END",
-    LOG_MESSAGE_START_COUNTUP_POST_ID => "PostListIdCountHandler.pm count_up_post_list_id() START",
-    LOG_MESSAGE_END_COUNTUP_POST_ID => "PostListIdCountHandler.pm count_up_post_list_id() END",
-    LOG_MESSAGE_ERR_NOT_FOUND_POST_LIST_ID_COUNT_FILE => "PostListIdCountHandler.pm NOT FOUND POST LIST ID COUNT FILE",
-    LOG_MESSAGE_ERR_POST_CONTENT_MAX_COUNT_OVER => "PostListIdCountHandler.pm NOT FOUND POST LIST ID COUNT FILE",
     # new_post_validation.pm
     LOG_MESSAGE_START_NEW_POST_VALIDATION => "new_post_validation.pm validate() START",
     LOG_MESSAGE_END_NEW_POST_VALIDATION => "new_post_validation.pm validate() END",
@@ -107,8 +100,7 @@ use constant{
     LOG_MESSAGE_START_DB_CONNECT => "DBHandler.pm db_connect() START",
     LOG_MESSAGE_END_DB_CONNECT => "DBHandler.pm db_connect() END",
     LOG_MESSAGE_ERR_DB_CONNECT => "DBHandler.pm db_connect() FAILED DB CONNECT",
-    LOG_MESSAGE_ERR_DB_DISCONNECT => "DBHandler.pm db_connect() FAILED DB DISCONNECT",
-
+    LOG_MESSAGE_ERR_DB_DISCONNECT => "DBHandler.pm db_connect() FAILED DB DISCONNECT"
 };
 1; #perlモジュールは真値で終わる必要があるため
 
